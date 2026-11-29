@@ -1,0 +1,7 @@
+streamlit
+google-genai
+pypdf
+python-dotenv
+pandas
+rouge-score
+matplotlib

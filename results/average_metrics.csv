@@ -1,0 +1,7 @@
+,Average Score
+ROUGE-1,0.3956
+ROUGE-2,0.179
+ROUGE-L,0.3224
+Precision,0.46
+Recall,0.5773
+F1 Score,0.5076

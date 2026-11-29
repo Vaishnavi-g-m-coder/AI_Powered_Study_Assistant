@@ -1,0 +1,83 @@
+id,generated_summary,generated_keywords,ROUGE-1,ROUGE-2,ROUGE-L,Precision,Recall,F1 Score,status
+1,"Here is a simple summary of the study material:
+
+* **Temperature Range:** Mesophiles grow best in moderate temperatures, usually between 25°C and 40°C (77°F to 104°F).
+* **Where They Live:** They are commonly found living inside or on the bodies of humans and other animals.
+* **Disease-Causing Organisms (Pathogens):** Many pathogenic (disease-causing) mesophiles grow best at 37°C (98°F), which is normal human body temperature.
+* **Uses in Food:** Mesophilic organisms are very useful in making foods and drinks like cheese, yogurt, beer, and wine.","Mesophiles, Moderate temperature, Pathogenic mesophiles, Optimal growth temperature, Human body temperature, Mesophilic organisms, Food preparation, Cheese, Yogurt, Fermentation",0.544,0.3252,0.496,0.7,0.875,0.7778,Success
+2,"Here is a simple summary of the study material:
+
+* Without the Coriolis effect, global winds would blow straight north-to-south or south-to-north.
+* In the Northern Hemisphere, the Coriolis effect makes winds blow northeast-to-southwest (or southwest-to-northeast).
+* In the Southern Hemisphere, the Coriolis effect makes winds blow northwest-to-southeast (or southeast-to-northwest).","Coriolis Effect, global winds, Northern Hemisphere, southern hemisphere, northeast, southwest, northwest, southeast, wind direction, meteorology",0.5217,0.2444,0.4565,0.5,0.8333,0.625,Success
+3,"Here is a simple summary of the study material:
+
+* **Phase Changes and Energy:** Changes of state are also called phase changes or phase transitions, and they always involve changes in the energy of a system.
+* **Endothermic Changes:** Going from a more-ordered state to a less-ordered state (like liquid to gas) is endothermic (absorbs energy).
+* **Exothermic Changes:** Going from a less-ordered state to a more-ordered state (like liquid to solid) is always exothermic (releases energy).
+* **Fusion (Melting):** Turning a solid into a liquid is called fusion or melting. The energy needed to melt 1 mole of a substance is its enthalpy of fusion ($\Delta H_{fus}$).
+* **Vaporization:** The energy change needed to turn 1 mole of a substance into a gas is its enthalpy of vaporization ($\Delta H_{vap}$).
+* **Sublimation:** Turning a solid directly into a gas is called sublimation. The energy needed for this is the enthalpy of sublimation ($\Delta H_{sub}$), which equals the enthalpy of fusion plus the enthalpy of vaporization.
+* **Heating Curves:** These are graphs showing a substance's temperature versus added heat (or heating time) at a constant rate, and they connect temperature changes to phase transitions.
+* **Superheated Liquid:** A superheated liquid is unstable; it is at a temperature and pressure where it should actually be a gas.
+* **Cooling Curves:** Cooling curves are not the exact opposite of heating curves because many liquids do not freeze at the expected temperature.
+* **Supercooled Liquids:** Instead of freezing right away, some liquids form a supercooled liquid, which is an unstable liquid phase that exists below the normal melting point.
+* **Inducing Crystallization:** Supercooled liquids usually turn into crystals if they sit for a while, or if a ""seed crystal"" of the same or a different substance is added to them.","Phase changes, Endothermic, Exothermic, Fusion, Enthalpy of fusion, Vaporization, Enthalpy of vaporization, Sublimation, Heating curves, Supercooled liquid",0.2294,0.0828,0.1706,0.8,0.8,0.8,Success
+4,"Here is a simple summary of the study material:
+
+* **Background:** The Kilauea volcano in Hawaii ejects red-hot rocks instead of smoke and ash.
+* **Given Information:** 
+  * A large rock is launched from the volcano.
+  * The starting speed (initial velocity) is $25.0\text{ m/s}$.
+  * The launch angle is $35.0^\circ$ above the horizontal.
+  * The rock lands on the side of the volcano at an altitude $20.0\text{ m}$ lower than where it started.
+* **Goals of the Problem:**
+  1. Calculate the total time the rock takes to travel along this path.
+  2. Determine the magnitude (speed) of the rock's velocity when it hits the ground.
+  3. Determine the direction of the rock's velocity at the moment of impact.","Projectile motion, Volcano, Speed, Angle, Horizontal, Altitude, Time, Magnitude, Direction, Velocity",0.3931,0.0936,0.289,0.1,0.125,0.1111,Success
+5,"Here is a simple summary of the study material:
+
+* **What are meteoroids?** They are space rocks that are smaller than asteroids. They range in size from large boulders down to tiny grains of sand.
+* **What is a meteor?** When a meteoroid enters Earth’s atmosphere, it burns up and creates a bright trail of glowing gas. This is commonly called a shooting star.
+* **What is a meteorite?** If a piece of the meteoroid does not burn up completely and actually lands on Earth's surface, the leftover rock is called a meteorite.","Meteoroids, Asteroids, Atmosphere, Vaporize, Glowing gas, Meteor, Meteorite, Earth, Boulders, Sand grains",0.4032,0.1639,0.3065,0.5,0.7143,0.5882,Success
+6,"Here is a simple summary of the study material:
+
+* **What it is:** A combustion reaction happens when a substance quickly reacts with oxygen.
+* **Common name:** This process is commonly called burning.
+* **Fuel:** The substance that burns is usually called fuel (for example, charcoal).
+* **Products:** Complete combustion produces carbon dioxide and water vapor.
+* **Energy released:** The reaction normally gives off heat and light.
+* **General equation:** Fuel + Oxygen $\rightarrow$ Carbon Dioxide + Water.","Combustion reaction, Oxygen, Charcoal, Burning, Fuel, Carbon dioxide, Water vapor, Heat, Light, Equation",0.6111,0.3962,0.5741,0.7,0.7778,0.7368,Success
+7,"Here is a simple summary of the study material:
+
+* **What Ring Species Show:** Ring species are an example of allopatric speciation (how new species form when populations are separated).
+* **How Subpopulations Work:** A species (like Species A) can have many smaller groups, called subpopulations, spread across a large area.
+* **Breeding Habits Nearby:** Neighboring subpopulations overlap slightly and can successfully breed with each other.
+* **Breeding Habits Far Apart:** Subpopulations at the opposite ends of the geographic range can **no** longer breed together successfully.
+* **Future Changes:** Because of this, the connection between the groups may break, creating one or more new species in the future.
+* **Example of the Black Bear:** 
+    * The American black bear (*Ursus americanus*) used to live all over North America, but its home range is now broken into pieces.
+    * These isolated groups have limited travel between them, so they adapt to their own specific environments.
+    * Different environments cause them to develop different traits.
+* **Final Outcome:** If these separated bear groups ever meet again in the future, they may or may not be able to breed. If they cannot breed, reproductive isolation happens, and one species turns into many.","Ring species, allopatric speciation, populations, subpopulations, overlap, interbreed, black bear, Ursus americanus, fragmented distribution, reproductive isolation",0.2643,0.0711,0.1762,0.5,0.5556,0.5263,Success
+8,"Here is a simple summary of the study material:
+
+* **What they are:** Alpha particles are positively charged particles given off by unstable atomic nuclei during radioactive decay.
+* **Composition:** Each alpha particle has two protons and two neutrons, which is the same as a helium-4 nucleus.
+* **Behavior:** After they are emitted, they can crash into other atoms and quickly lose their energy.
+* **Penetrating power:** They have very low penetrating power and can be completely stopped by a single sheet of paper or even the outer layer of human skin.","Alpha particles, positively charged particles, unstable atomic nuclei, radioactive decay, two protons, two neutrons, helium-4 nucleus, emission, low penetrating power, sheet of paper",0.464,0.2602,0.336,0.1,0.125,0.1111,Success
+9,"Here is a simple summary of the study material:
+
+* **Painting:** Keeping iron painted blocks water and oxygen from touching the iron, which stops rust as long as the paint stays unbroken.
+* **Alloying:** Mixing iron with other metals, like chromium to make stainless steel, creates a protective outer layer that stops the iron from corroding.
+* **Galvanization (Zinc-Plating):** Coating iron with zinc protects it because zinc is more active (has a lower reduction potential) and will rust instead of the iron, even if the zinc layer gets scratched.
+* **Cathodic Protection:** Protecting metal by making it the cathode in a galvanic cell, which stops it from oxidizing.
+* **Sacrificial Anodes:** Underground iron tanks and pipes are protected from rusting by connecting them to more active metals like zinc or magnesium. These active metals corrode instead of the iron and must be replaced over time to keep the iron safe.","corrosion, rust, alloying, stainless steel, chromium, galvanized iron, reduction potential, cathodic protection, galvanic cell, sacrificial anode",0.24,0.0462,0.1486,0.3,0.3,0.3,Success
+10,"Here is a simple summary of the study material:
+
+* **What labels show:** The information next to the label tells you what to look for.
+* **Serving size location:** You can find the serving size at the top of the label.
+* **Definition of serving size:** It tells you the amount of food you need to eat to get the listed nutrients. 
+* **Example of a serving:** In the pictured label, one cup of food equals one serving.
+* **Calories:** The number of calories in one serving is listed right next to the serving size.
+* **Example of calories:** There are 250 calories in one serving of this food.","Nutrition label, serving size, nutrients, food, calories, label, information, cup, serving, listed",0.2857,0.1069,0.2707,0.4,0.6667,0.5,Success
